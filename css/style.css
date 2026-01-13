@@ -1,0 +1,407 @@
+
+
+/*----------------------------------
+   home(index)
+----------------------------------*/
+/* 全体 */
+* { box-sizing: border-box; }
+
+body {
+  font-family: "メイリオ", "Rounded Mplus 1c", sans-serif;
+  text-align: center;
+  margin:0;
+  background-image:
+  linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
+  url("../assets/bg/sweets.png"),
+  linear-gradient(180deg, #f0f4ff, #ffeef5);
+  background-repeat: repeat, repeat, no-repeat;
+  background-size: 350px, 350px, auto;
+  background-position: center, center, center;
+  background-attachment: fixed;
+  color: #333;
+  min-height: 100vh;
+}
+
+
+/* ヘッダー */
+header {
+  padding: 25px 15px 20px;
+  background: linear-gradient(135deg, #a9c9ff, #ffd6e8);
+  color: white;
+  border-bottom: 4px solid #7fa7ff;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* メニュー */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 320px;
+  margin: 40px auto;
+  padding: 0 10px;
+}
+
+/* メニューボタン */
+.menu a {
+  background: linear-gradient(135deg, #ffffff, #f0f4ff);
+  padding: 18px 15px;
+  border-radius: 18px;
+  box-shadow: 
+    0 4px 8px rgba(0,0,0,0.15),
+    inset 0 1px 0 rgba(255,255,255,0.9);
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+/* キラッと光る演出 */
+.menu a::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 120%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.6),
+    transparent
+  );
+  transition: 0.4s;
+}
+
+.menu a:hover::before {
+  left: 100%;
+}
+
+.menu a:hover {
+  background: linear-gradient(135deg, #fff0f7, #e4ebff);
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 8px 14px rgba(0,0,0,0.2);
+}
+
+/* フッター共通 */
+footer {
+  margin: 35px 0 20px;
+  font-size: 13px;
+}
+
+footer a {
+  color: #7fa7ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* 戻るリンク用 */
+.back-link {
+  display: inline-block;
+  margin: 18px auto 0;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #ff7fa0;
+  text-decoration: none !important;
+  border-radius: 20px;
+  border: 1px solid #9fb0ff;
+  border-color: #ffc0d0;
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+  transition: 0.2s;
+}
+
+/* ホバー時 */
+.back-link:hover {
+  text-decoration: none !important;
+  background: #fff0f5;
+  transform: translateY(-1px);
+}
+
+/*----------------------------------
+   character(creator)
+----------------------------------*/
+
+.creator {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.preview {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  margin: 0 auto 20px;
+}
+
+.preview #base, .preview #p-base, .preview #c-base { z-index: 1; }
+.preview #hair, .preview #p-hair, .preview #c-hair { z-index: 2; }
+.preview #eyes, .preview #p-eyes, .preview #c-eyes { z-index: 3; }
+.preview #mouth, .preview #p-mouth, .preview #c-mouth { z-index: 4; }
+
+.preview img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  display: block;
+}
+
+form h2 {
+  margin-top: 15px;
+  font-size: 18px;
+  text-align: left;
+}
+
+form select, form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+}
+
+.creator button {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  background: #7fa7ff;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+.creator button:hover {
+  background: #5a8cff;
+}
+
+
+
+/*----------------------------------
+   profile
+----------------------------------*/
+
+
+.profile {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.profile-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.profile-info {
+  background: #ffffffcc;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+  text-align: left;
+  width: 100%;
+  max-width: 320px;
+}
+
+.profile-info h2 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.profile-buttons {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn {
+  display: block;
+  text-decoration: none;
+  text-align: center;
+  padding: 10px 15px;
+  border-radius: 10px;
+  background: #7fa7ff;
+  color: white;
+  font-weight: bold;
+  font-size: 14px; 
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #5a8cff;
+  transform: translateY(-1px);
+}
+
+.btn.sub {
+  background: #ccccff;
+}
+
+.btn.sub:hover {
+  background: #b0b0ff;
+}
+
+.btn.danger {
+  background: #ff8fa3;
+}
+
+.btn.danger:hover {
+  background: #ff6f88;
+}
+
+.btn.danger {
+  border: none;
+}
+
+/*----------------------------------
+   chat
+----------------------------------*/
+
+.chat-page {
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.preview.mini {
+  width: 250px;
+  height: 250px;
+}
+
+.chat-chara-info h2 {
+  margin: 0 0 5px;
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.chat-box {
+  background: #ffffffcc;
+  border-radius: 12px;
+  padding: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+#chatLog {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 5px;
+  max-height: 260px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* 吹き出し */
+#chatLog li {
+  display: flex;
+}
+
+#chatLog li.me {
+  justify-content: flex-end;
+}
+
+#chatLog li.chara {
+  justify-content: flex-start;
+}
+
+#chatLog li span {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 16px;
+  max-width: 75%;
+  word-wrap: break-word;
+  font-size: 14px;
+}
+
+#chatLog li.me span {
+  background: #7fa7ff;
+  color: white;
+}
+
+#chatLog li.chara span {
+  background: #e9ecff;
+  color: #333;
+}
+
+.chat-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  align-items: center;
+}
+
+/* 入力ボックス */
+.chat-form input#msg {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #7fa7ff;
+  background: #ffffff;
+  color: #333333;
+  box-sizing: border-box;
+  min-height: 40px;
+}
+
+/* placeholder の色 */
+.chat-form input#msg::placeholder {
+  color: #999999;
+}
+
+/* 送信ボタン（チャット用） */
+.chat-form button {
+  padding: 10px 16px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: none;
+  background: #7fa7ff;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap;
+  box-sizing: border-box;
+  min-height: 40px;
+}
+
+.chat-form button:hover {
+  background: #5a8cff;
+}

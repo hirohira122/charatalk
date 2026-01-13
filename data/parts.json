@@ -1,0 +1,6 @@
+{
+  "eyes": ["eyes_01.png","eyes_02.png"],
+  "mouth": ["mouth_01.png","mouth_02.png"],
+  "hair": ["hair_01.png","hair_02.png"],
+  "base": { "boy":"base_boy.png", "girl":"base_girl.png", "dog":"base_dog.png" }
+}

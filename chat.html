@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>会話する - CharaTalk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>会話する</h1>
+    <p>作ったキャラとおしゃべりしよう</p>
+  </header>
+
+  <main class="chat-page">
+
+    <section class="chat-header">
+      <div class="preview mini">
+        <img id="c-base"  src="assets/base_boy.png"   alt="base">
+        <img id="c-hair"  src="assets/hair/hair_01.png"  alt="hair">
+        <img id="c-eyes"  src="assets/eyes/eyes_01.png"  alt="eyes">
+        <img id="c-mouth" src="assets/mouth/mouth_01.png" alt="mouth">
+      </div>
+      <div class="chat-chara-info">
+        <h2 id="c-name">ななし</h2>
+        <p>性格：<span id="c-personality">-</span></p>
+      </div>
+    </section>
+
+    <section id="chat" class="chat-box">
+      <ul id="chatLog"></ul>
+
+      <form id="chatForm" class="chat-form">
+        <input id="msg" name="msg" type="text" placeholder="メッセージを入力…" autocomplete="off">
+        <button type="submit">送信</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <a href="profile.html" class="back-link">プロフィールに戻る</a> /
+    <a href="index.html" class="back-link">トップへ</a>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
